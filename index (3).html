@@ -1,0 +1,151 @@
+<!doctype html>
+<!--
+  PÁGINA PÚBLICA DE «TRENES EN VÍA»
+  =================================
+  Antes de subirla, abre este archivo con el Bloc de notas y sustituye:
+    Valentín García Tomás  -> tu nombre o el de tu empresa
+    trenes.en.via@gmail.com            -> un correo de contacto real
+  Después arrastra ESTA CARPETA (web-publica) a https://app.netlify.com/drop
+  y copia la URL https://....netlify.app que te dé: es la que pide Play Console
+  para la «Política de privacidad» y como sitio web de la app.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trenes en Vía · Privacidad y condiciones</title>
+<style>
+  :root{--ink:#16283f;--muted:#5c6f87;--line:#e3e9f2;--bg:#eef3f9;--brand:#6a3fd0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Segoe UI",Roboto,sans-serif}
+  header{background:#fff;border-bottom:1px solid var(--line);padding:22px 20px;text-align:center}
+  header strong{font-size:22px;letter-spacing:.2px}
+  header small{display:block;color:var(--muted);margin-top:3px}
+  main{max-width:820px;margin:26px auto 60px;padding:0 18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:20px;box-shadow:0 8px 26px rgba(20,45,80,.06)}
+  h1{font-size:26px;margin:0 0 6px}h2{font-size:20px;margin:28px 0 8px}h3{font-size:17px;margin:20px 0 6px}
+  p{margin:8px 0}a{color:var(--brand)}
+  ul{padding-left:22px}li{margin:5px 0}
+  .pend{background:#fff3cd;border:1px solid #f0d78c;border-radius:6px;padding:1px 5px;font-weight:700}
+  .aviso{background:#fff8e6;border:1px solid #f0d78c;border-radius:14px;padding:14px 18px;margin-bottom:20px;font-size:15px}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:#f6f9fd}
+  nav{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+  nav a{background:#f2ecff;border:1px solid #c3b0f0;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:600;font-size:14px}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:0 18px 40px}
+  .pill{display:inline-block;background:#e8f8f0;color:#0a633d;border:1px solid #86d3ae;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+</style>
+</head>
+<body>
+<header><strong>Trenes en Vía</strong><small>Privacidad, condiciones y fuentes · Última actualización: 26 de noviembre de 2026</small></header>
+<main>
+
+<div class="aviso"><b>Para el publicador:</b> sustituye <span class="pend">Valentín García Tomás</span> y <span class="pend">trenes.en.via@gmail.com</span> por tus datos reales antes de dar de alta esta URL en Play Console. Después borra este recuadro.</div>
+
+<div class="card">
+  <h1>Política de privacidad</h1>
+  <p><span class="pill">Sin cuenta, nada sale de tu móvil</span></p>
+  <p><b>Responsable:</b> <span class="pend">Valentín García Tomás</span> · <b>Contacto:</b> <span class="pend">trenes.en.via@gmail.com</span></p>
+
+  <h2>1. Resumen</h2>
+  <p><b>Sin cuenta, Trenes en Vía no envía tus datos personales a ningún servidor:</b> todo lo que hace con tu ubicación ocurre dentro de tu teléfono y solo si tú lo autorizas. <b>Si decides usar «Contactos en directo» (función opcional), se crea una cuenta y tu posición y tus mensajes pasan por un servidor, solo para las personas que tú autorices</b> (apartado 4.2).</p>
+
+  <h2>2. Datos que trata</h2>
+  <table>
+    <tr><th>Dato</th><th>Dónde se trata</th><th>¿Se envía a un servidor?</th></tr>
+    <tr><td>Posición GPS (latitud, longitud, precisión, velocidad)</td><td>Solo en el dispositivo</td><td>No</td></tr>
+    <tr><td>Alias que escribes para compartir</td><td>Solo en el dispositivo</td><td>No</td></tr>
+    <tr><td>Lista de estaciones para el buscador del panel ADIF (se renueva cada 14 días)</td><td>Solo en el dispositivo (almacenamiento local de la app)</td><td>No</td></tr>
+    <tr><td>Ajustes de la app, trenes que sigues y última lista de trenes recibida (máx. 30 min, para verla sin conexión)</td><td>Solo en el dispositivo (almacenamiento local de la app)</td><td>No</td></tr>
+    <tr><td><i>Solo con «Contactos en directo»:</i> nombre de usuario y contraseña (solo como huella cifrada)</td><td>Servidor de contactos</td><td><b>Sí</b>, a ese servidor</td></tr>
+    <tr><td><i>Solo con «Contactos en directo»:</i> contactos y permisos que concedes</td><td>Servidor de contactos</td><td><b>Sí</b></td></tr>
+    <tr><td><i>Solo con «Contactos en directo»:</i> mensajes de chat</td><td>Servidor de contactos (90 días)</td><td><b>Sí</b></td></tr>
+    <tr><td><i>Solo con «Contactos en directo»:</i> posición GPS y tren, mientras compartes</td><td>Servidor, solo en memoria: no se guarda en disco ni hay historial</td><td><b>Sí</b>, solo mientras compartes</td></tr>
+    <tr><td><i>Solo con «Contactos en directo» y los avisos activados:</i> identificador de notificaciones de tu móvil (token de Firebase)</td><td>Servidor de contactos; los avisos pasan por Google (Firebase Cloud Messaging)</td><td><b>Sí</b>, a ese servidor y a Google</td></tr>
+    <tr><td><i>Solo con «Contactos en directo»:</i> denuncias que envías o recibes (con los últimos mensajes como prueba)</td><td>Servidor de contactos</td><td><b>Sí</b></td></tr>
+    <tr><td>Enlace de posición compartida</td><td>Lo envías tú por la app que elijas</td><td>No lo enviamos nosotros</td></tr>
+    <tr><td>Consultas de trenes y mapas (HTTPS anónimas)</td><td>RadarDeTrenes, IGN/CNIG/IDEE</td><td>Solo la URL, sin identificadores personales</td></tr>
+  </table>
+  <p>Sin «Contactos en directo», la app no tiene cuentas, no pide nombre, correo ni contraseña y no mantiene bases de datos ni registros propios. Con esa función se pide solo un nombre de usuario y una contraseña (no correo ni teléfono). En ningún caso usa cookies, incluye publicidad ni analítica.</p>
+
+  <h2>3. Permisos de Android</h2>
+  <ul>
+    <li><b>INTERNET</b>: descargar la posición de los trenes y las capas opcionales.</li>
+    <li><b>ACCESS_NETWORK_STATE</b>: detectar si hay red y avisar del modo sin conexión.</li>
+    <li><b>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</b>: mostrar tu punto, <b>solo</b> tras pulsar «Ver mi GPS sin compartir» o activar «Compartir mi ubicación», con confirmación de Android.</li>
+    <li><b>POST_NOTIFICATIONS</b> y <b>VIBRATE</b>: avisos locales del dispositivo.</li>
+  </ul>
+  <p>Puedes revocar los permisos en Ajustes → Aplicaciones → Trenes en Vía → Permisos. Dentro de la app, «Dejar de compartir» detiene el GPS al instante.</p>
+
+  <h2>4. Compartir la posición</h2>
+  <h3>4.1 Por enlace (sin cuenta)</h3>
+  <p>«Compartir mi posición» genera un mensaje con tu alias, coordenadas, un enlace a un mapa público (Google Maps) y tu tren, y lo entrega al menú de compartir de Android (WhatsApp, Telegram, SMS, correo…). No recibimos ese enlace; en este modo no hay sala común, servidor de presencia ni lista de viajeros. Quien lo abre ve ese punto en su propio mapa, sin historial ni seguimiento continuo.</p>
+
+  <h3>4.2 Contactos en directo (opcional, con cuenta)</h3>
+  <p>Es una función <b>voluntaria</b>: solo existe si introduces en Ajustes la dirección de un servidor de contactos y creas una cuenta.</p>
+  <ul>
+    <li><b>Quién te ve:</b> únicamente los contactos a los que tú des permiso expreso, uno a uno, y solo mientras tengas activado «Compartir mi viaje». No hay ningún mapa público de personas. Los contactos se añaden con un código de invitación de un solo uso.</li>
+    <li><b>Consentimiento y control:</b> antes de compartir se muestra un aviso que debes aceptar. Puedes parar en cualquier momento (tu posición desaparece al instante para tus contactos), retirar el permiso a cada contacto, bloquear o denunciar a cualquiera y eliminarlo.</li>
+    <li><b>Duración:</b> el viaje compartido se detiene solo a las 6 horas por defecto (tú eliges de 2 a 12).</li>
+    <li><b>Qué se guarda:</b> tu posición en vivo solo existe en la memoria del servidor mientras compartes y se borra al parar; <b>no hay historial de recorridos</b>. Los mensajes se conservan 90 días o hasta que borres el contacto o la cuenta.</li>
+    <li><b>Con la pantalla apagada:</b> mientras compartes, un servicio de Android en primer plano <b>sigue enviando tu posición aunque la pantalla esté apagada o la app en segundo plano</b>. Siempre verás un aviso permanente («Trenes en Vía · compartiendo tu viaje») con un botón para dejar de compartir. Solo funciona mientras compartes y se detiene al terminar el tiempo elegido, al pulsar «Dejar de compartir» o al cerrar sesión. La app no solicita el permiso de ubicación «en segundo plano».</li>
+    <li><b>Avisos (notificaciones):</b> si los activas, el servidor envía avisos a tu móvil a través de Google (Firebase Cloud Messaging): mensaje nuevo, «X comparte su viaje», «X sin señal» (tras 15 minutos sin posición) y «X vuelve a estar en línea». Incluyen el <b>nombre del contacto y un texto breve</b>; <b>el contenido de los mensajes del chat no se envía a Google</b>. Puedes desactivarlos en los ajustes de Android o cerrando sesión.</li>
+    <li><b>Sin señal:</b> si tu móvil pierde cobertura o GPS, tus contactos ven tu <b>última posición conocida con su antigüedad</b> («sin señal · hace 5 min»). La app <b>no puede garantizar</b> localización continua en túneles o zonas sin cobertura y <b>no es un servicio de emergencias</b>: ante una urgencia, llama al 112.</li>
+    <li><b>Tus derechos:</b> puedes borrar tu cuenta y todos tus datos desde la app. El responsable del servidor atiende además las solicitudes de acceso, rectificación, supresión, oposición, limitación y portabilidad.</li>
+    <li><b>Base jurídica:</b> tu consentimiento para compartir la ubicación (revocable en cualquier momento) y la ejecución del servicio para el resto de datos; las denuncias, el interés legítimo de proteger a los usuarios.</li>
+    <li><b>Responsable y alojamiento:</b> quien opera el servidor de contactos al que te conectas; sus datos y su proveedor de alojamiento figuran en la dirección <code>/privacidad</code> de ese servidor.</li>
+  </ul>
+
+  <h2>5. Servicios de terceros</h2>
+  <p>La app consulta de forma anónima <a href="https://radardetrenes.com">RadarDeTrenes</a> (flota y estaciones), como respaldo el visor de tiempo real de Renfe (<code>tiempo-real.largorecorrido.renfe.com</code>), <a href="https://opentopomap.org">OpenTopoMap</a> (mapa con el que se abre la app) y los servicios de <a href="https://www.ign.es">IGN / CNIG / IDEE</a> (capas y altitud). Estas peticiones solo incluyen la dirección IP que exige el protocolo y, en el caso de los mapas, el rectángulo visible; <b>nunca tu posición GPS</b>. Cada servicio tiene su propia política de privacidad.</p>
+
+  <h2>6. Conservación y eliminación</h2>
+  <p>Sin «Contactos en directo» no se conserva nada en servidores; con esa función, lo que guarda el servidor es lo indicado en el apartado 4.2. Nunca hay historial de ubicaciones. El alias y el tren elegido viven solo en la memoria de la sesión; los ajustes, los trenes que sigues y la última lista de trenes recibida se guardan solo en tu dispositivo. Desinstalar la app o borrar sus datos elimina todo ese estado local. Los enlaces enviados por otras apps se borran desde esas apps.</p>
+
+  <h2>7. Menores, seguridad y cambios</h2>
+  <p>La app no se dirige a menores de 13 años; «Contactos en directo» está reservada a mayores de 18. No hay chat público y todas las comunicaciones usan HTTPS; con cuenta, la contraseña se guarda solo como huella cifrada. Si una futura versión tratase datos de otra forma, esta política se actualizaría antes de publicarla.</p>
+
+  <h2>8. Contacto y derechos</h2>
+  <p>Para cualquier consulta de privacidad o para ejercer tus derechos conforme al RGPD, escribe a <span class="pend">trenes.en.via@gmail.com</span>. Sin «Contactos en directo» no conservamos datos personales; con ella, puedes borrar tu cuenta desde la app y ejercer tus derechos ante el responsable del servidor.</p>
+</div>
+
+<div class="card">
+  <h1>Condiciones de uso</h1>
+  <h2>1. Qué es</h2>
+  <p>Aplicación de pago único para Android que muestra, con carácter informativo, trenes en circulación en España, la ubicación del dispositivo y cartografía opcional del IGN. Es un <b>proyecto independiente y no oficial</b>, sin relación con Renfe, ADIF ni ningún operador ferroviario.</p>
+
+  <h2>2. Información no oficial</h2>
+  <p>Los datos proceden de fuentes públicas agregadas por RadarDeTrenes (Renfe / ADIF) y de IGN / CNIG / IDEE. Pueden tener desfases, errores o interrupciones. Que un tren no aparezca no demuestra que esté cancelado. La velocidad es una estimación entre lecturas, no un dato oficial. <b>Para horarios contractuales, billetes, cancelaciones o decisiones de viaje, consulta siempre los canales oficiales.</b> La app no vende billetes.</p>
+  <p><b>Cobertura:</b> solo se visualizan trenes cuya posición GPS publican Renfe / ADIF. Iryo no publica la posición de sus trenes; Ouigo, mercancías y otros operadores pueden no aparecer o no tener GPS público. La app no muestra posiciones estimadas como si fueran reales. Dentro de la app, el panel <b>«⚑ Cobertura»</b> —que se abre automáticamente la primera vez— detalla todas las marcas incluidas, los registros técnicos y las no incluidas. La app abre con el Callejero IGN; la pestaña «Trenes» permite filtrar por marca comercial y muestra cada tren como un dibujo con locomotora y coches, «Mi GPS» solicita el permiso de ubicación solo al pulsar «Activar mi GPS», «Contacto» incluye el Modo Trayecto de bajo consumo, «🚉 ADIF» muestra tableros de estación y las capas IGN/IDEE permiten zoom profundo con teselas oficiales.</p>
+  <p><b>No es un sistema de seguridad:</b> los datos llegan con desfase, no incluyen señalización, estado de la vía ni comunicaciones con el maquinista, y la app no sirve para prevenir accidentes ni para decisiones operativas o de emergencia. Ante una incidencia, llame al <b>112</b> y siga los canales oficiales de ADIF y del operador.</p>
+
+  <h2>3. Uso permitido</h2>
+  <p>Licencia personal, no exclusiva e intransferible para dispositivos propios, conforme a las condiciones de Google Play. Queda prohibido redistribuir o revender la app, descompilarla, ocultar las atribuciones, usar los datos como propios u oficiales, hacer uso abusivo de los servicios de terceros y emplearla para fines que exijan precisión crítica.</p>
+
+  <p><b>Contactos en directo:</b> es opcional. Compartir tu ubicación requiere tu consentimiento y solo la ven los contactos que autorices. Está prohibido pedir o exigir a otra persona que comparta su ubicación contigo, usar la app para seguir, vigilar o acosar a nadie, y enviar contenido ilegal, ofensivo o spam. Puedes denunciar a un contacto desde la app; las cuentas que incumplan podrán ser suspendidas o eliminadas. La localización puede interrumpirse (túneles, falta de cobertura, batería) y la app no garantiza localización continua ni sustituye a los servicios de emergencia (112).</p>
+
+  <h2>4. Precio y reembolsos</h2>
+  <p>El pago único, los impuestos y las devoluciones los gestiona <b>Google Play</b> según sus condiciones. No hay suscripciones ni compras dentro de la app. Para orientación: <span class="pend">trenes.en.via@gmail.com</span>.</p>
+
+  <h2>5. Disponibilidad y responsabilidad</h2>
+  <p>La app depende de servicios gratuitos ajenos y de internet para el datos en directo; su disponibilidad y exactitud no están garantizadas. Si la fuente falla, se muestra un modo local claramente marcado como simulación. La app se ofrece «tal cual» y el titular no responde de pérdidas, retrasos ni decisiones tomadas a partir de la información mostrada.</p>
+
+  <h2>6. Propiedad intelectual, legislación y contacto</h2>
+  <p>El código, el diseño y el mapa vectorial son propios. Las marcas mencionadas pertenecen a sus titulares y se usan solo de forma descriptiva. Los datos se reutilizan bajo CC BY 4.0 (RadarDeTrenes, Renfe, ADIF, IGN/CNIG/IDEE) y ODbL (OpenStreetMap), con las atribuciones visibles en la app. Estas condiciones se rigen por la legislación española, sin perjuicio de los derechos imperativos de los consumidores. Contacto: <span class="pend">trenes.en.via@gmail.com</span>.</p>
+</div>
+
+<div class="card">
+  <h1>Fuentes y atribuciones</h1>
+  <ul>
+    <li><b>Datos de trenes:</b> <a href="https://radardetrenes.com">RadarDeTrenes</a> · datos agregados bajo <b>CC BY 4.0</b> (uso comercial permitido citando la fuente). Fuente original: <b>Renfe · Datos Abiertos</b> y <b>ADIF</b>.</li>
+    <li><b>Cartografía:</b> mapa vectorial propio; capas opcionales <b>© IGN / CNIG / IDEE · CC BY 4.0</b>; altitud del Modelo Digital del Terreno del IGN; geodatos de <b>OpenStreetMap · ODbL</b>; mapa de inicio <b>© OpenTopoMap (CC-BY-SA)</b>, con datos © OpenStreetMap y SRTM.</li>
+    <li><b>Aviso:</b> app independiente y no oficial, no afiliada a Renfe ni a ADIF. Información orientativa.</li>
+  </ul>
+  <p style="font-size:14px;color:#5c6f87">Detalle legal de la fuente: <a href="https://radardetrenes.com/sobre">radardetrenes.com/sobre</a> · Documentación de la API: <a href="https://radardetrenes.com/docs">radardetrenes.com/docs</a></p>
+</div>
+
+</main>
+<footer>Trenes en Vía · versión 1.0.0 · Página pública para Google Play</footer>
+</body>
+</html>
