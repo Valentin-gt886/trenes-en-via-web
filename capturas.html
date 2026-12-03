@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trenes en Vía · Así es la app</title>
+<meta name="description" content="Capturas de Trenes en Vía: los trenes de Alta Velocidad de España en directo, en tu móvil.">
+<style>
+  :root{--ink:#16283f;--muted:#5c6f87;--line:#e3e9f2;--bg:#eef3f9;--brand:#6a3fd0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+  header{background:#16283f;color:#fff;padding:26px 20px 22px;text-align:center}
+  header strong{font-size:26px}
+  header small{display:block;opacity:.85;margin-top:4px}
+  main{max-width:1100px;margin:24px auto 50px;padding:0 16px}
+  .intro{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:22px;box-shadow:0 8px 26px rgba(20,45,80,.06)}
+  .intro ul{margin:8px 0 0;padding-left:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+  figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 8px 22px rgba(20,45,80,.07)}
+  figure img{width:100%;height:auto;display:block;border-radius:12px;cursor:zoom-in}
+  figcaption{font-size:14px;color:var(--muted);padding:8px 4px 2px;text-align:center}
+  nav{text-align:center;margin:26px 0 0}
+  nav a{display:inline-block;background:#f2ecff;border:1px solid #c3b0f0;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:600;color:var(--brand);margin:4px}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:0 18px 40px}
+</style>
+</head>
+<body>
+<header><strong>🚄 Trenes en Vía</strong><small>Así es la app · los trenes de Alta Velocidad en directo, en tu móvil</small></header>
+<main>
+<div class="intro">
+  <b>Trenes en Vía</b> muestra en tiempo real los trenes que circulan por España, con especial atención a la Alta Velocidad:
+  <ul>
+    <li>Posición de cada tren, su vía y el punto kilométrico aproximado.</li>
+    <li>Varios mapas: relieve, satélite, red ferroviaria y mapas oficiales del IGN.</li>
+    <li>Avisos de trenes llegados, parados o sin señal, y búsqueda de cualquier tren.</li>
+  </ul>
+</div>
+<div class="grid">
+  <figure><img src="captura-1.jpg" alt="Toda España en directo, sobre mapa de relieve" loading="lazy" width="720" height="1460"><figcaption>Toda España en directo, sobre mapa de relieve</figcaption></figure>
+  <figure><img src="captura-2.jpg" alt="Mapa de la red: Alta Velocidad, larga distancia, cercanías…" loading="lazy" width="720" height="1460"><figcaption>Mapa de la red: Alta Velocidad, larga distancia, cercanías…</figcaption></figure>
+  <figure><img src="captura-3.jpg" alt="Vista satélite con todos los trenes en vía" loading="lazy" width="720" height="1460"><figcaption>Vista satélite con todos los trenes en vía</figcaption></figure>
+  <figure><img src="captura-4.jpg" alt="Madrid: cada AVE con su vía y su punto kilométrico" loading="lazy" width="720" height="1460"><figcaption>Madrid: cada AVE con su vía y su punto kilométrico</figcaption></figure>
+  <figure><img src="captura-5.jpg" alt="Mapa topográfico del IGN: Alvia entrando en Mieres" loading="lazy" width="720" height="1460"><figcaption>Mapa topográfico del IGN: Alvia entrando en Mieres</figcaption></figure>
+  <figure><img src="captura-6.jpg" alt="Pantalla completa: aviso de tren parado fuera de estación" loading="lazy" width="720" height="1460"><figcaption>Pantalla completa: aviso de tren parado fuera de estación</figcaption></figure>
+  <figure><img src="captura-7.jpg" alt="Detalle en Atocha: tren llegado, origen y destino" loading="lazy" width="720" height="1460"><figcaption>Detalle en Atocha: tren llegado, origen y destino</figcaption></figure>
+</div>
+<nav><a href="./">Privacidad, condiciones y fuentes</a></nav>
+</main>
+<footer>Capturas de la versión de prueba 2.2.2 · Trenes en Vía es una app independiente, no vinculada a ningún operador ferroviario ni a ADIF.</footer>
+<script>document.querySelectorAll('figure img').forEach(i=>i.onclick=()=>window.open(i.src,'_blank'));</script>
+</body>
+</html>
